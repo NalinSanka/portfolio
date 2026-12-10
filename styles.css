@@ -1441,3 +1441,22 @@ img {
     grid-template-columns: 1fr;
   }
 }
+
+.mech-card--wide {
+  grid-column: span 2;
+}
+
+.mech-card--wide .mech-main {
+  aspect-ratio: 16 / 10;
+}
+
+.mech-full {
+  display: block;
+  cursor: zoom-in;
+}
+
+@media (max-width: 760px) {
+  .mech-card--wide {
+    grid-column: span 1;
+  }
+}

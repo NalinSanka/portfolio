@@ -17,6 +17,8 @@ document.querySelectorAll(".mech-thumbs button").forEach((thumb) => {
     const image = thumb.querySelector("img");
     const main = card.querySelector(".mech-main");
     main.src = image.getAttribute("src");
+    const fullLink = card.querySelector(".mech-full");
+    if (fullLink) fullLink.href = image.getAttribute("src");
     main.alt = thumb.getAttribute("aria-label").replace(/^Show /, "");
     card.querySelectorAll(".mech-thumbs button").forEach((other) => other.setAttribute("aria-pressed", String(other === thumb)));
   });

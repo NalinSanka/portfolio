@@ -14,7 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=7" />
+    <link rel="stylesheet" href="styles.css?v=8" />
   </head>
   <body>
     <header class="topbar">
@@ -73,6 +73,7 @@
                 <button type="button" data-filter="all" aria-pressed="true">All</button>
                 <button type="button" data-filter="consumer" aria-pressed="false">Consumer products</button>
                 <button type="button" data-filter="sheet-metal" aria-pressed="false">Sheet metal</button>
+                <button type="button" data-filter="castings" aria-pressed="false">Castings</button>
                 <button type="button" data-filter="assemblies" aria-pressed="false">Assemblies</button>
               </div>
 
@@ -124,6 +125,29 @@
                     <img class="mech-main" src="assets/projects/sheet-metal-tray.png?v=2" alt="Ventilated sheet metal tray isometric CAD view" loading="lazy" />
                     <h4>Ventilated Tray</h4>
                     <p>Sheet metal tray with slotted side walls and mounting lugs.</p>
+                  </article>
+                </div>
+              </div>
+              <div class="mech-group" data-group="castings">
+                <h3>Castings</h3>
+                <div class="mech-grid">
+                  <article class="mech-card mech-card--wide">
+                    <a class="mech-full" href="assets/projects/tree-grate-hero.png" target="_blank" rel="noopener" title="Open full size">
+                      <img class="mech-main" src="assets/projects/tree-grate-hero.png" alt="Tree grate assembled view" loading="lazy" />
+                    </a>
+                    <div class="mech-thumbs" role="group" aria-label="Ductile Iron Tree Grate views">
+                      <button type="button" aria-pressed="true" aria-label="Show Tree grate assembled view">
+                        <img src="assets/projects/tree-grate-hero.png" alt="" loading="lazy" />
+                      </button>
+                      <button type="button" aria-pressed="false" aria-label="Show Tree grate underside with casting notes">
+                        <img src="assets/projects/tree-grate-underside.png" alt="" loading="lazy" />
+                      </button>
+                      <button type="button" aria-pressed="false" aria-label="Show Tree grate plan with dimensions">
+                        <img src="assets/projects/tree-grate-plan.png" alt="" loading="lazy" />
+                      </button>
+                    </div>
+                    <h4>Ductile Iron Tree Grate</h4>
+                    <p>Self-initiated sand-casting design study, modelled in SolidWorks: a 1200 x 1200 mm grate made as two identical castings from one pattern. Select the picture to open it full size.</p>
                   </article>
                 </div>
               </div>
@@ -200,6 +224,6 @@
     </footer>
 
     <script src="script.js?v=4"></script>
-    <script src="gallery.js?v=1"></script>
+    <script src="gallery.js?v=2"></script>
   </body>
 </html>
