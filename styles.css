@@ -1460,3 +1460,29 @@ img {
     grid-column: span 1;
   }
 }
+
+/* Home page mechanical cards */
+.mech-card--link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 200ms ease;
+}
+
+.mech-card--link:hover,
+.mech-card--link:focus-visible {
+  border-color: var(--text-light);
+}
+
+.mech-tag {
+  display: block;
+  margin: 0.9rem 1rem 0;
+  color: var(--accent-strong);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.mech-card--link h4 {
+  margin-top: 0.35rem;
+}
