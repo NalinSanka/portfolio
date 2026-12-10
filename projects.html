@@ -14,7 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=6" />
+    <link rel="stylesheet" href="styles.css?v=7" />
   </head>
   <body>
     <header class="topbar">
@@ -69,34 +69,73 @@
                 </p>
               </div>
 
-              <div class="archive-gallery">
-                <article class="archive-gallery-card">
-                  <img src="assets/projects/sample-pos-main.png" alt="POS machine hero render" loading="lazy" />
-                </article>
-                <article class="archive-gallery-card">
-                  <img src="assets/projects/sample-pos-front-v2.png?v=2" alt="POS machine front render" loading="lazy" />
-                </article>
-                <article class="archive-gallery-card">
-                  <img src="assets/projects/sample-pos-rear-v2.png?v=2" alt="POS machine rear render" loading="lazy" />
-                </article>
-                <article class="archive-gallery-card">
-                  <img src="assets/projects/sample-box.png" alt="Box with lid concept render" loading="lazy" />
-                </article>
-                <article class="archive-gallery-card">
-                  <img src="assets/projects/sample-seat.png" alt="Seat design render" loading="lazy" />
-                </article>
-                <article class="archive-gallery-card">
-                  <img src="assets/projects/cylinder-clamp-assembly.png?v=2" alt="Cylinder clamp assembly isometric CAD view" loading="lazy" />
-                </article>
-                <article class="archive-gallery-card">
-                  <img src="assets/projects/fd-22553-sheet-metal-chassis.png?v=2" alt="FD-22553 sheet metal chassis isometric CAD view" loading="lazy" />
-                </article>
-                <article class="archive-gallery-card">
-                  <img src="assets/projects/sheet-metal-enclosure.png?v=2" alt="Sheet metal enclosure isometric CAD view" loading="lazy" />
-                </article>
-                <article class="archive-gallery-card">
-                  <img src="assets/projects/sheet-metal-tray.png?v=2" alt="Ventilated sheet metal tray isometric CAD view" loading="lazy" />
-                </article>
+              <div class="mech-filters" role="group" aria-label="Filter mechanical projects">
+                <button type="button" data-filter="all" aria-pressed="true">All</button>
+                <button type="button" data-filter="consumer" aria-pressed="false">Consumer products</button>
+                <button type="button" data-filter="sheet-metal" aria-pressed="false">Sheet metal</button>
+                <button type="button" data-filter="assemblies" aria-pressed="false">Assemblies</button>
+              </div>
+
+              <div class="mech-group" data-group="consumer">
+                <h3>Consumer products</h3>
+                <div class="mech-grid">
+                  <article class="mech-card">
+                    <img class="mech-main" src="assets/projects/sample-pos-main.png" alt="POS machine hero render" loading="lazy" />
+                    <div class="mech-thumbs" role="group" aria-label="POS Machine views">
+                      <button type="button" aria-pressed="true" aria-label="Show POS machine hero render">
+                        <img src="assets/projects/sample-pos-main.png" alt="" loading="lazy" />
+                      </button>
+                      <button type="button" aria-pressed="false" aria-label="Show POS machine front render">
+                        <img src="assets/projects/sample-pos-front-v2.png?v=2" alt="" loading="lazy" />
+                      </button>
+                      <button type="button" aria-pressed="false" aria-label="Show POS machine rear render">
+                        <img src="assets/projects/sample-pos-rear-v2.png?v=2" alt="" loading="lazy" />
+                      </button>
+                    </div>
+                    <h4>POS Machine</h4>
+                    <p>Point-of-sale terminal with a touch display and a contactless payment module.</p>
+                  </article>
+                  <article class="mech-card mech-card--cover">
+                    <img class="mech-main" src="assets/projects/sample-box.png" alt="Box with lid concept render" loading="lazy" />
+                    <h4>Box With Lid</h4>
+                    <p>Compact enclosure concept with softened industrial geometry.</p>
+                  </article>
+                  <article class="mech-card">
+                    <img class="mech-main" src="assets/projects/sample-seat.png" alt="Seat design render" loading="lazy" />
+                    <h4>Seat Design</h4>
+                    <p>Ergonomic form exploring texture, contour and support.</p>
+                  </article>
+                </div>
+              </div>
+              <div class="mech-group" data-group="sheet-metal">
+                <h3>Sheet metal</h3>
+                <div class="mech-grid">
+                  <article class="mech-card">
+                    <img class="mech-main" src="assets/projects/fd-22553-sheet-metal-chassis.png?v=2" alt="FD-22553 sheet metal chassis isometric CAD view" loading="lazy" />
+                    <h4>FD-22553 Chassis</h4>
+                    <p>Sheet metal chassis with panel cut-outs and mounting holes.</p>
+                  </article>
+                  <article class="mech-card">
+                    <img class="mech-main" src="assets/projects/sheet-metal-enclosure.png?v=2" alt="Sheet metal enclosure isometric CAD view" loading="lazy" />
+                    <h4>Enclosure</h4>
+                    <p>Sheet metal enclosure with side openings and corner mounting tabs.</p>
+                  </article>
+                  <article class="mech-card">
+                    <img class="mech-main" src="assets/projects/sheet-metal-tray.png?v=2" alt="Ventilated sheet metal tray isometric CAD view" loading="lazy" />
+                    <h4>Ventilated Tray</h4>
+                    <p>Sheet metal tray with slotted side walls and mounting lugs.</p>
+                  </article>
+                </div>
+              </div>
+              <div class="mech-group" data-group="assemblies">
+                <h3>Assemblies</h3>
+                <div class="mech-grid">
+                  <article class="mech-card">
+                    <img class="mech-main" src="assets/projects/cylinder-clamp-assembly.png?v=2" alt="Cylinder clamp assembly isometric CAD view" loading="lazy" />
+                    <h4>Cylinder Clamp</h4>
+                    <p>Clamp assembly driven by a tie-rod cylinder through a pivoting linkage.</p>
+                  </article>
+                </div>
               </div>
             </div>
           </div>
@@ -161,5 +200,6 @@
     </footer>
 
     <script src="script.js?v=4"></script>
+    <script src="gallery.js?v=1"></script>
   </body>
 </html>
